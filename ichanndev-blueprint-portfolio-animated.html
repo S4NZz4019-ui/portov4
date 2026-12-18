@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio resmi Ichanndev (Ahmad Ikhsan Mubarok), Frontend Web Developer dari Malang, Jawa Timur.">
+  <meta name="keywords" content="Ichanndev, I Chan Developer, Ahmad Ikhsan Mubarok, Web Developer Malang, Frontend Developer">
+  <meta name="author" content="Ichanndev">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Ichanndev — Creative Developer">
+  <meta property="og:description" content="Mengubah kode menjadi seni dunia digital.">
+  <meta property="og:image" content="/IMG-20250926-WA0082(1).jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ichanndev.my.id">
+  <title>IChan.dev — Ahmad Ikhsan Mubarok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+    :root{--paper:#f4f3ef;--ink:#111827;--muted:#596273;--line:#111827;--yellow:#f5e642;--orange:#ff895c;--blue:#b9d8ff;--white:#fff;--shadow:6px 6px 0 var(--ink);--radius:18px;--nav-h:76px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background-color:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;overflow-x:hidden;background-image:radial-gradient(#11182716 .8px,transparent .8px);background-size:18px 18px}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.35;background:linear-gradient(90deg,transparent 49.8%,#1118270b 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#1118270b 50%,transparent 50.2%);background-size:72px 72px}
+    a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}img{max-width:100%;display:block}.mono,.eyebrow,.number,.meta,.tag{font-family:"JetBrains Mono",monospace}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.section{padding:100px 0}.section-head{display:flex;align-items:center;gap:16px;margin-bottom:36px}.section-head .number{font-size:14px;background:var(--yellow);border:2px solid var(--ink);padding:9px 12px;box-shadow:3px 3px 0 var(--ink);font-weight:700}.section-head h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.06em;margin:0}.section-head .rule{height:2px;background:var(--ink);flex:1;opacity:.25}
+    .eyebrow{font-size:11px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}.highlight{background:var(--yellow);padding:0 .13em;box-decoration-break:clone;-webkit-box-decoration-break:clone}.highlight.orange{background:var(--orange)}.sticker{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:2px solid var(--ink);border-radius:999px;background:var(--white);font:700 11px "JetBrains Mono",monospace;box-shadow:3px 3px 0 var(--ink);transform:rotate(-3deg)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border:2px solid var(--ink);border-radius:12px;background:var(--yellow);font-weight:800;box-shadow:4px 4px 0 var(--ink);transition:.2s transform,.2s box-shadow,.2s background}.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}.btn.secondary{background:var(--white)}.btn.small{padding:10px 14px;font-size:13px}
+    /* navigation */
+    .nav{position:sticky;top:0;z-index:100;background:#f4f3efeb;backdrop-filter:blur(14px);border-bottom:2px solid var(--ink)}.nav-inner{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:23px;font-weight:900;letter-spacing:-.08em}.brand span{background:var(--yellow);padding:2px 5px;border:2px solid var(--ink);border-radius:6px}.nav-links{display:flex;gap:22px;align-items:center}.nav-links a{font-size:12px;font-weight:800;position:relative}.nav-links a::after{content:"";height:3px;background:var(--yellow);position:absolute;left:0;right:100%;bottom:-7px;transition:.2s}.nav-links a:hover::after{right:0}.nav-actions{display:flex;align-items:center;gap:9px}.music-btn,.menu-btn{border:2px solid var(--ink);background:var(--white);border-radius:10px;padding:10px 12px;font-size:12px;font-weight:800;box-shadow:3px 3px 0 var(--ink)}.menu-btn{display:none}
+    /* hero */
+    .hero{min-height:calc(100vh - var(--nav-h));display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px;padding-top:70px;padding-bottom:90px}.hero h1{font-size:clamp(48px,7.2vw,88px);line-height:.98;letter-spacing:-.085em;margin:22px 0}.hero-copy{font-size:16px;line-height:1.8;color:var(--muted);max-width:610px}.hero-copy strong{color:var(--ink)}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.hero-art{min-height:430px;position:relative;display:grid;place-items:center}.portrait-frame{width:min(330px,75%);aspect-ratio:4/5;background:var(--blue);border:3px solid var(--ink);border-radius:26px;box-shadow:12px 12px 0 var(--ink);padding:12px;transform:rotate(3deg);position:relative}.portrait-frame img{width:100%;height:100%;object-fit:cover;border:2px solid var(--ink);border-radius:15px;background:#ddd}.portrait-caption{position:absolute;bottom:-22px;left:18px;background:var(--yellow);border:2px solid var(--ink);padding:8px 12px;font:700 11px "JetBrains Mono";transform:rotate(-4deg)}.float-sticker{position:absolute;border:2px solid var(--ink);background:var(--white);box-shadow:4px 4px 0 var(--ink);border-radius:13px;padding:12px 15px;font:700 13px "JetBrains Mono";animation:float 4s ease-in-out infinite;transition:.2s}.float-sticker:hover{transform:translateY(-8px) rotate(5deg) scale(1.06)}.s1{top:8%;left:2%;transform:rotate(-9deg)}.s2{right:0;top:22%;background:var(--yellow);animation-delay:.8s}.s3{bottom:8%;left:4%;background:var(--orange);animation-delay:1.4s}.s4{bottom:14%;right:1%;transform:rotate(7deg);animation-delay:2s}@keyframes float{50%{translate:0 -12px}}
+    /* cards */
+    .panel,.project,.skill,.info-card,.timeline-card,.contact-card{background:var(--white);border:2px solid var(--ink);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}.panel:hover,.project:hover,.skill:hover,.info-card:hover,.timeline-card:hover,.contact-card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+    .identity-sheet{padding:28px;background:var(--white);position:relative;overflow:hidden}.identity-sheet::after{content:"BDL / ID-03";position:absolute;right:22px;top:20px;font:700 11px "JetBrains Mono";opacity:.5}.identity-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink);padding-bottom:17px;margin-bottom:24px}.identity-top h3{margin:0;font-size:22px}.identity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.identity-item{padding:18px 16px;border-right:1px dashed #11182755;border-bottom:1px dashed #11182755}.identity-item:nth-child(3n){border-right:0}.identity-item:nth-last-child(-n+3){border-bottom:0}.identity-item label{display:block;color:var(--muted);font:10px "JetBrains Mono";text-transform:uppercase;margin-bottom:8px}.identity-item strong{font-size:15px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.project{overflow:hidden}.project.wide{grid-column:1/-1;display:grid;grid-template-columns:1.15fr .85fr}.project-media{height:230px;overflow:hidden;background:#e7e7e7;border-bottom:2px solid var(--ink);position:relative}.project.wide .project-media{height:100%;min-height:270px;border-bottom:0;border-right:2px solid var(--ink)}.project-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.project:hover .project-media img{transform:scale(1.045)}.project-body{padding:22px}.project-head{display:flex;justify-content:space-between;gap:12px;align-items:start}.project-head h3{margin:0;font-size:22px;letter-spacing:-.05em}.project-index{font:700 12px "JetBrains Mono";background:var(--yellow);border:2px solid var(--ink);padding:5px 8px}.project-body p{color:var(--muted);line-height:1.65;font-size:13px;min-height:42px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.tag{font-size:10px;font-weight:700;border:1.5px solid var(--ink);border-radius:6px;padding:5px 8px;background:#f2f2ee}.text-link{font-size:12px;font-weight:900;border-bottom:2px solid var(--ink);padding-bottom:3px}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:20px;display:flex;gap:14px;align-items:center}.skill-no{font:700 11px "JetBrains Mono";background:var(--yellow);border:2px solid var(--ink);padding:7px;border-radius:7px}.skill h3{font-size:15px;margin:0 0 4px}.skill p{margin:0;color:var(--muted);font-size:11px}
+    /* achievement */
+    .achievement-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.cert-card{border:2px solid var(--ink);border-radius:13px;background:white;overflow:hidden;box-shadow:4px 4px 0 var(--ink);cursor:zoom-in;transition:.2s}.cert-card:hover{transform:translateY(-4px) rotate(-.5deg)}.cert-card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e5e7eb}.cert-card div{padding:11px}.cert-card strong{font-size:12px;display:block}.cert-card small{font:10px "JetBrains Mono";color:var(--muted)}.timeline{display:grid;gap:13px}.timeline-card{padding:20px}.timeline-card h3{margin:0 0 10px;font-size:17px}.timeline-card ul{margin:0;padding-left:19px;color:var(--muted);line-height:1.9;font-size:13px}.timeline-card p{color:var(--muted);font-size:12px;line-height:1.6;margin:8px 0 0}
+    .about-grid{display:grid;grid-template-columns:.72fr 1.28fr;gap:50px;align-items:center}.about-photo{padding:12px;background:var(--orange);border:2px solid var(--ink);border-radius:20px;box-shadow:9px 9px 0 var(--ink);transform:rotate(-3deg)}.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--ink);border-radius:12px}.about-copy p{line-height:1.8;color:var(--muted)}.quote{padding:20px 22px;background:var(--yellow);border:2px solid var(--ink);border-left:8px solid var(--ink);border-radius:12px;font-weight:800;line-height:1.65;box-shadow:4px 4px 0 var(--ink)}
+    .contact-panel{background:var(--yellow);border:3px solid var(--ink);border-radius:25px;padding:clamp(25px,5vw,55px);box-shadow:9px 9px 0 var(--ink);text-align:center}.contact-panel h2{font-size:clamp(34px,6vw,62px);letter-spacing:-.07em;margin:12px 0}.contact-panel p{color:#374151}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.contact-card{padding:14px 18px;min-width:190px;text-align:left;display:flex;gap:12px;align-items:center}.contact-card b{font-size:13px}.contact-card small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+    footer{padding:28px 0;border-top:2px solid var(--ink);margin-top:90px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font:11px "JetBrains Mono";color:var(--muted)}
+    /* modal + reveal */
+    .modal{position:fixed;inset:0;background:#111827c9;z-index:500;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{width:min(760px,100%);max-height:90vh;overflow:auto;background:var(--paper);border:3px solid var(--ink);border-radius:20px;box-shadow:10px 10px 0 #000;position:relative}.modal-close{position:sticky;top:10px;float:right;margin:10px 10px 0 0;border:2px solid var(--ink);background:var(--yellow);border-radius:9px;width:38px;height:38px;font-weight:900;z-index:2}.modal-content{padding:25px}.modal-content img{width:100%;max-height:440px;object-fit:contain;background:#e5e7eb;border:2px solid var(--ink);border-radius:12px}.modal-content h3{font-size:27px;letter-spacing:-.05em;margin:18px 0 8px}.modal-content p{color:var(--muted);line-height:1.7}.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s,transform .65s}.reveal.in{opacity:1;transform:none}
+    .mobile-nav{display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:900px){.nav-links{gap:12px}.nav-links a{font-size:11px}.hero{gap:20px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){:root{--nav-h:66px}.wrap{width:min(100% - 28px,560px)}.nav-inner{height:66px}.nav-links,.nav-actions .contact-nav{display:none}.menu-btn{display:block}.mobile-nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--ink);padding:14px 20px}.mobile-nav.open{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.mobile-nav a{padding:12px;border:1.5px solid var(--ink);border-radius:8px;background:white;font-weight:800;font-size:12px}.hero{grid-template-columns:1fr;text-align:center;padding-top:60px;gap:30px}.hero-copy{margin:auto}.hero-actions{justify-content:center}.hero-art{min-height:360px;grid-row:1}.portrait-frame{width:235px}.s1{left:0}.s2{right:0}.section{padding:72px 0}.section-head{margin-bottom:25px}.identity-grid{grid-template-columns:repeat(2,1fr)}.identity-item:nth-child(3n){border-right:1px dashed #11182755}.identity-item:nth-child(2n){border-right:0}.identity-item:nth-last-child(-n+3){border-bottom:1px dashed #11182755}.identity-item:nth-last-child(-n+2){border-bottom:0}.project-grid,.achievement-layout,.about-grid{grid-template-columns:1fr}.project.wide{grid-column:auto;display:block}.project.wide .project-media{height:220px;min-height:0;border-right:0;border-bottom:2px solid var(--ink)}.project-media{height:210px}.skills-grid{grid-template-columns:1fr 1fr}.about-grid{gap:35px}.about-photo{max-width:290px;margin:auto}.contact-links{display:grid}.contact-card{width:100%}.footer-inner{justify-content:center;text-align:center}}
+    @media(max-width:420px){.skills-grid,.cert-grid{grid-template-columns:1fr}.identity-item{padding:14px 10px}.identity-item strong{font-size:13px}.hero h1{font-size:48px}.float-sticker{font-size:10px;padding:9px}.hero-art{min-height:320px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+    /* ============================================================
+       MOTION LAYER — additive only; original colors and layout stay intact
+       ============================================================ */
+    html.js:not(.no-motion) { scroll-padding-top: calc(var(--nav-h) + 18px); }
+    html:not(.js) #pageLoader{display:none}
+    html:not(.js) .reveal{opacity:1;transform:none}
+
+    /* Technical preloader curtain */
+    #pageLoader{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:24px;background:var(--ink);color:var(--paper);transform:translateY(0);transition:transform .72s cubic-bezier(.76,0,.24,1);will-change:transform;overflow:hidden}
+    #pageLoader::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background:linear-gradient(90deg,transparent 49.8%,#f4f3ef22 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#f4f3ef22 50%,transparent 50.2%);background-size:42px 42px}
+    #pageLoader.is-hidden{transform:translateY(-105%);pointer-events:none}
+    #pageLoader.is-leaving{transform:translateY(0);pointer-events:auto}
+    .loader-panel{position:relative;width:min(560px,100%);padding:clamp(22px,5vw,38px);border:2px solid var(--paper);box-shadow:8px 8px 0 var(--yellow);background:var(--ink)}
+    .loader-kicker{display:flex;align-items:center;gap:9px;color:var(--yellow);font:700 10px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+    .loader-kicker::before{content:"";width:8px;height:8px;background:var(--yellow);border:1px solid var(--paper);display:inline-block;animation:loaderPulse .8s steps(2,end) infinite}
+    .loader-title{margin:19px 0 24px;font:700 clamp(15px,3vw,20px) "JetBrains Mono",monospace;line-height:1.6;letter-spacing:.01em}
+    .loader-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:9px;color:#f4f3efb8;font:10px "JetBrains Mono",monospace}
+    #loaderPercent{color:var(--yellow);font-size:1em;font-weight:700;font-variant-numeric:tabular-nums}
+    .loader-track{height:7px;border:1px solid #f4f3ef88;padding:1px;background:#f4f3ef18;overflow:hidden}
+    #loaderFill{height:100%;width:0;background:var(--yellow);transform-origin:left;transition:width .08s linear}
+    .loader-foot{margin-top:17px;color:#f4f3ef88;font:9px "JetBrains Mono",monospace;letter-spacing:.12em}
+    @keyframes loaderPulse{50%{opacity:.25}}
+
+    /* Scroll progress sits immediately below the sticky navigation */
+    #scrollProgress{position:fixed;top:calc(var(--nav-h) + 2px);left:0;right:0;height:3px;z-index:110;pointer-events:none;background:transparent}
+    #scrollProgressFill{width:100%;height:100%;background:var(--yellow);transform:scaleX(0);transform-origin:left center;will-change:transform;box-shadow:0 1px 0 #11182722}
+
+    /* Reveal motion and per-grid stagger timing */
+    .reveal{opacity:0;transform:translate3d(0,28px,0) scale(.985);transition:opacity .68s cubic-bezier(.2,.7,.2,1),transform .68s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+    .reveal.in{opacity:1;transform:translate3d(0,0,0) scale(1)}
+
+    /* Keep the established hover lift visible after a reveal completes */
+    .project.reveal.in:hover,.skill.reveal.in:hover,.timeline-card.reveal.in:hover,.contact-card.reveal.in:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+    .cert-card.reveal.in:hover{transform:translateY(-4px) rotate(-.5deg)}
+    .project.reveal.in:active,.skill.reveal.in:active,.timeline-card.reveal.in:active,.contact-card.reveal.in:active,.cert-card.reveal.in:active{transform:translate(2px,2px) scale(.99)!important;box-shadow:1px 1px 0 var(--ink)!important}
+
+    /* Tactile press interaction */
+    .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+    .btn:active,.music-btn:active,.menu-btn:active,.project:active,.skill:active,.timeline-card:active,.contact-card:active,.cert-card:active{transform:translate(2px,2px) scale(.99)!important;box-shadow:1px 1px 0 var(--ink)!important}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+
+    /* Persistent active-state line for desktop and mobile navigation */
+    .nav-links a.is-active::after{right:0}
+    .mobile-nav a.is-active{background:var(--yellow);box-shadow:2px 2px 0 var(--ink)}
+
+    /* Scroll-linked sticker motion; original sticker angles are retained */
+    .float-sticker{--sticker-rotation:0deg;--parallax-y:0px;--parallax-rotation:0deg;transform:translate3d(0,var(--parallax-y),0) rotate(calc(var(--sticker-rotation) + var(--parallax-rotation)))}
+    .float-sticker:hover{transform:translate3d(0,calc(var(--parallax-y) - 8px),0) rotate(calc(var(--sticker-rotation) + 5deg + var(--parallax-rotation))) scale(1.06)}
+    .s1{--sticker-rotation:-9deg}.s4{--sticker-rotation:7deg}
+
+    /* Animated modal visibility and dialog zoom */
+    .modal{display:flex;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .26s ease,visibility 0s linear .26s}
+    .modal.open{display:flex;opacity:1;visibility:visible;pointer-events:auto;transition:opacity .26s ease,visibility 0s}
+    .modal-box{opacity:0;transform:translate3d(0,16px,0) scale(.965);transition:opacity .26s ease,transform .32s cubic-bezier(.2,.75,.25,1)}
+    .modal.open .modal-box{opacity:1;transform:translate3d(0,0,0) scale(1)}
+
+    @media(prefers-reduced-motion:reduce){
+      #pageLoader{transition:none}
+      .loader-kicker::before{animation:none}
+      .reveal{opacity:1;transform:none;transition:none;will-change:auto}
+      .float-sticker{animation:none!important;transform:rotate(var(--sticker-rotation))}
+      .modal,.modal-box{transition:none}
+      #scrollProgressFill{will-change:auto}
+    }
+    @media(max-width:700px){#scrollProgress{top:calc(var(--nav-h) + 2px)}}
+
+  </style>
+</head>
+<body>
+
+  <div id="pageLoader" role="status" aria-live="polite" aria-label="Memuat portal developer">
+    <div class="loader-panel">
+      <div class="loader-kicker">ICHAN.DEV / SYSTEM BOOT</div>
+      <div class="loader-title" id="loaderMessage">MEMUAT PORTAL DEVELOPER... <span id="loaderPercent">0%</span> → 100%</div>
+      <div class="loader-meta"><span>LOADING PROGRESS</span><span>INITIALIZING</span></div>
+      <div class="loader-track"><div id="loaderFill"></div></div>
+      <div class="loader-foot">INITIALIZING INTERFACE · PLEASE STAND BY</div>
+    </div>
+  </div>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="IChan.dev beranda">IChan<span>.dev</span></a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#identitas">Identitas</a><a href="#showcase">Showcase</a><a href="#arsenal">Arsenal</a><a href="#prestasi">Prestasi</a><a href="#tentang">Tentang</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="music-btn" id="musicToggle" type="button">▶ Play Music</button>
+        <a class="btn small contact-nav" href="#kontak">Hubungi Saya ↗</a>
+        <button class="menu-btn" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi mobile">
+      <a href="#identitas">01 · Identitas</a><a href="#showcase">02 · Showcase</a><a href="#arsenal">03 · Arsenal</a><a href="#prestasi">04 · Prestasi</a><a href="#tentang">Tentang</a><a href="#kontak">Hubungi Saya</a>
+    </nav>
+  </header>
+
+  <div id="scrollProgress" aria-hidden="true"><div id="scrollProgressFill"></div></div>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div class="hero-content reveal">
+        <span class="sticker">✳ PORTAL DEVELOPER · MALANG, ID</span>
+        <h1>Mengubah kode jadi <span class="highlight">seni digital</span>, bukan cuma asal jalan.</h1>
+        <p class="hero-copy"><strong>Ahmad Ikhsan Mubarok</strong> — dikenal sebagai <strong>Ichanndev / I Chan Developer</strong>. Developer kreatif berusia 15 tahun, berstatus student & freelancer, dengan fokus pada <strong>Frontend Creative Development</strong>.</p>
+        <div class="hero-actions"><a class="btn" href="#showcase">Lihat Karya <span>→</span></a><a class="btn secondary" href="#kontak">Hubungi Saya ↗</a></div>
+        <p class="eyebrow" style="margin-top:30px;color:#697386">DESIGN · CODE · EXPERIMENT · REPEAT</p>
+      </div>
+      <div class="hero-art reveal" aria-label="Foto profil dan stiker dekoratif">
+        <span class="float-sticker s1">&lt;HTML /&gt;</span><span class="float-sticker s2">01 — CREATIVE</span><span class="float-sticker s3">✳ PIXEL PERFECT</span><span class="float-sticker s4">{ code: "art" }</span>
+        <div class="portrait-frame"><img src="/IMG-20250926-WA0082(1).jpg" alt="Foto profil Ichanndev" onerror="this.src='https://placehold.co/500x650/e5e7eb/111827?text=Ichanndev+Profile'"><span class="portrait-caption">ICHAN / DEVELOPER</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="identitas"><div class="wrap">
+      <div class="section-head reveal"><span class="number">01</span><h2>Lembar <span class="highlight">Identitas</span></h2><span class="rule"></span></div>
+      <div class="panel identity-sheet reveal">
+        <div class="identity-top"><div><span class="eyebrow">TECHNICAL DATA SHEET / BDL-03</span><h3>Personal Specification</h3></div><span class="sticker">REV. 2026</span></div>
+        <div class="identity-grid">
+          <div class="identity-item"><label>01 / Nama Lengkap</label><strong>Ahmad Ikhsan Mubarok</strong></div>
+          <div class="identity-item"><label>02 / IT Name</label><strong>I Chan Developer</strong></div>
+          <div class="identity-item"><label>03 / Usia</label><strong>15 Tahun</strong></div>
+          <div class="identity-item"><label>04 / Status</label><strong>Student & Freelancer</strong></div>
+          <div class="identity-item"><label>05 / Lokasi</label><strong>Malang, Jawa Timur</strong></div>
+          <div class="identity-item"><label>06 / Pendidikan</label><strong>SMKN 11 Malang</strong></div>
+          <div class="identity-item"><label>07 / Fokus</label><strong>Frontend Creative Dev</strong></div>
+          <div class="identity-item"><label>08 / Bidang</label><strong>Web & Digital Experience</strong></div>
+          <div class="identity-item"><label>09 / Identitas</label><strong>@ichanndev</strong></div>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section" id="showcase" style="background:#e9edf1;border-block:2px solid var(--ink)"><div class="wrap">
+      <div class="section-head reveal"><span class="number">02</span><h2>Meja <span class="highlight orange">Bongkar</span> / Showcase</h2><span class="rule"></span></div>
+      <div class="project-grid">
+        <article class="project reveal" data-project="comic"><div class="project-media"><img src="/Screenshot_20251112-103552_Spck Editor.png" alt="Screenshot Portofolio Komik Style" onerror="this.src='https://placehold.co/800x500/f5e642/111827?text=Comic+Portfolio'"></div><div class="project-body"><div class="project-head"><h3>Portofolio Komik Style</h3><span class="project-index">01</span></div><p>Konsep unik dengan gaya visual komik untuk menghadirkan portofolio yang ekspresif dan berbeda.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div><button class="text-link detail-btn" data-project="comic">Lihat Detail →</button></div></article>
+        <article class="project reveal" data-project="games"><div class="project-media"><img src="/Screenshot_20251110-022143_Spck Editor.png" alt="Screenshot Game Collection" onerror="this.src='https://placehold.co/800x500/b9d8ff/111827?text=Game+Collection'"></div><div class="project-body"><div class="project-head"><h3>Game Collection</h3><span class="project-index">02</span></div><p>Katalog game interaktif dengan fitur filter untuk membantu pengunjung menemukan game.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div><button class="text-link detail-btn" data-project="games">Lihat Detail →</button></div></article>
+        <article class="project reveal" data-project="payment"><div class="project-media"><img src="/Screenshot_20251112-102249_Spck Editor.png" alt="Screenshot All Payment" onerror="this.src='https://placehold.co/800x500/ff895c/111827?text=All+Payment'"></div><div class="project-body"><div class="project-head"><h3>All Payment</h3><span class="project-index">03</span></div><p>Pembayaran modern dan responsif. Memudahkan pembayaran melalui aplikasi uang digital dengan pilihan payment yang lengkap.</p><div class="tags"><span class="tag">Frontend</span><span class="tag">UI/UX</span></div><button class="text-link detail-btn" data-project="payment">Lihat Detail →</button></div></article>
+        <article class="project reveal" data-project="birthday"><div class="project-media"><img src="/Screenshot_20260627-124637_Spck Editor.jpg" alt="Screenshot Birthday Event" onerror="this.src='https://placehold.co/800x500/f5e642/111827?text=Birthday+Event'"></div><div class="project-body"><div class="project-head"><h3>Birthday Event</h3><span class="project-index">04</span></div><p>Halaman ucapan berbentuk website yang dapat di-custom sendiri untuk kata-kata atau kalimat. Praktis, mudah disampaikan, dan penuh effort.</p><div class="tags"><span class="tag">Animation</span><span class="tag">Frontend & Backend</span></div><button class="text-link detail-btn" data-project="birthday">Lihat Detail →</button></div></article>
+        <article class="project wide reveal" data-project="coffee"><div class="project-media"><img src="/Screenshot_20260627-125125_Spck Editor.jpg" alt="Screenshot Website Coffee Shop" onerror="this.src='https://placehold.co/1000x500/e8d5c4/111827?text=Coffee+Shop'"></div><div class="project-body"><div class="project-head"><h3>Website Coffee Shop</h3><span class="project-index">05</span></div><p>Pemesanan online yang diteruskan ke nomor WhatsApp. Praktis, cepat, dan membantu pelanggan mengetahui menu dengan mudah.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Frontend</span></div><button class="text-link detail-btn" data-project="coffee">Lihat Detail →</button></div></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="arsenal"><div class="wrap">
+      <div class="section-head reveal"><span class="number">03</span><h2>Arsenal / <span class="highlight">Tech Stack</span></h2><span class="rule"></span></div>
+      <div class="skills-grid">
+        <article class="skill reveal"><span class="skill-no">01</span><div><h3>HTML</h3><p>Struktur halaman web</p></div></article>
+        <article class="skill reveal"><span class="skill-no">02</span><div><h3>CSS</h3><p>Styling & visual interface</p></div></article>
+        <article class="skill reveal"><span class="skill-no">03</span><div><h3>JavaScript</h3><p>Logic & DOM interactivity</p></div></article>
+        <article class="skill reveal"><span class="skill-no">04</span><div><h3>Dart</h3><p>App development</p></div></article>
+        <article class="skill reveal"><span class="skill-no">05</span><div><h3>VS Code</h3><p>Code editor</p></div></article>
+        <article class="skill reveal"><span class="skill-no">06</span><div><h3>Cak Logic</h3><p>Logic tool</p></div></article>
+        <article class="skill reveal"><span class="skill-no">07</span><div><h3>Gemini</h3><p>AI assistant</p></div></article>
+        <article class="skill reveal"><span class="skill-no">08</span><div><h3>Claude</h3><p>AI assistant</p></div></article>
+        <article class="skill reveal"><span class="skill-no">09</span><div><h3>ChatGPT</h3><p>AI assistant</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="prestasi" style="background:#e9edf1;border-block:2px solid var(--ink)"><div class="wrap">
+      <div class="section-head reveal"><span class="number">04</span><h2>Prestasi & <span class="highlight">Jejak</span></h2><span class="rule"></span></div>
+      <div class="achievement-layout">
+        <div class="reveal"><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px"><div><span class="eyebrow">DICODING ACADEMY · 2025—2026</span><h3 style="margin:6px 0;font-size:22px">Galeri Sertifikat</h3></div><span class="sticker">08 FILES</span></div>
+          <div class="cert-grid">
+            <button class="cert-card" data-cert="sertifikat1.jpg" data-title="Frontend Web Developer Certification"><img src="sertifikat1.jpg" alt="Sertifikat Frontend Web Developer" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Frontend+Web+Developer'"><div><strong>Frontend Web Developer Certification</strong><small>2026 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat2.jpg" data-title="Spec-Driven Development"><img src="sertifikat2.jpg" alt="Sertifikat Spec-Driven Development" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Spec-Driven+Development'"><div><strong>Spec-Driven Development</strong><small>2025 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat3.jpg" data-title="Introduction to Financial Literacy"><img src="sertifikat3.jpg" alt="Sertifikat Financial Literacy" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Financial+Literacy'"><div><strong>Introduction to Financial Literacy</strong><small>2026 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat4.jpg" data-title="Dasar AI"><img src="sertifikat4.jpg" alt="Sertifikat Dasar AI" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Dasar+AI'"><div><strong>Dasar AI</strong><small>2026 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat5.jpg" data-title="Structured Query Language SQL"><img src="sertifikat5.jpg" alt="Sertifikat SQL" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=SQL'"><div><strong>Structured Query Language SQL</strong><small>2026 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat6.jpg" data-title="Cloud dan Gen AI di AWS"><img src="sertifikat6.jpg" alt="Sertifikat Cloud dan Gen AI di AWS" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Cloud+and+Gen+AI'"><div><strong>Cloud dan Gen AI di AWS</strong><small>2025 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat7.jpg" data-title="Dasar Manajemen Proyek"><img src="sertifikat7.jpg" alt="Sertifikat Dasar Manajemen Proyek" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Manajemen+Proyek'"><div><strong>Dasar Manajemen Proyek</strong><small>2026 · Dicoding Academy</small></div></button>
+            <button class="cert-card" data-cert="sertifikat8.jpg" data-title="Dasar Data Science"><img src="sertifikat8.jpg" alt="Sertifikat Dasar Data Science" onerror="this.src='https://placehold.co/700x500/e5e7eb/111827?text=Data+Science'"><div><strong>Dasar Data Science</strong><small>2024 · My IQ (belum tes lagi)</small></div></button>
+          </div>
+        </div>
+        <div class="timeline reveal">
+          <article class="timeline-card"><span class="eyebrow">EDUCATION / 01</span><h3>Jejak Pendidikan</h3><ul><li>PAUD Tunas Bangsa</li><li>SDN BK2</li><li>SMPN 12 Malang</li><li>SMKN 11 Malang</li></ul><p>Bukti jejak pendidikan.</p></article>
+          <article class="timeline-card"><span class="eyebrow">ORGANIZATION / 02</span><h3>Organisasi & Kegiatan Aktif</h3><ul><li>Dicoding Academy</li><li>Duta Pelajar Edukasi Indonesia (DPEI)</li><li>Duta Generasi Berdampak Nusantara Batch 2 (GMBN)</li></ul><p>Ikut serta / berpartisipasi aktif dalam organisasi Nasional-Internasional dalam memperebutkan kejuaraan.</p></article>
+          <article class="timeline-card"><span class="eyebrow">CERTIFICATION / 03</span><h3>Catatan Sertifikasi</h3><p>Lulus sertifikasi keahlian Development dengan predikat sangat memuaskan.</p><p>Frontend Web Developer Certification · Spec-Driven Development · Introduction to Financial Literacy · Dasar AI · Structured Query Language SQL · Cloud dan Gen AI di AWS · Dasar Manajemen Proyek · Dasar Data Science.</p></article>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section" id="tentang"><div class="wrap">
+      <div class="section-head reveal"><span class="number">05</span><h2>Tentang <span class="highlight orange">Saya</span></h2><span class="rule"></span></div>
+      <div class="about-grid">
+        <div class="about-photo reveal"><img src="fotoorggtg.png" alt="Foto Ichanndev" onerror="this.src='https://placehold.co/500x650/e5e7eb/111827?text=Ichan'"></div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">A LITTLE STORY ABOUT ME</span>
+          <h2 style="font-size:clamp(28px,4vw,42px);letter-spacing:-.06em;margin:10px 0">Hai, teman-teman! Saya <span class="highlight">Ichanndev.</span></h2>
+          <p>Saya Ahmad Ikhsan Mubarok, seorang pengembang web muda di Indonesia, Malang, Jawa Timur. Perjalanan coding sebagai programmer saya dimulai dari SMP tahun 2025, ketika saya menemukan ketertarikan mendalam pada bagaimana sebuah kode ajaib website & game bekerja.</p>
+          <p>Saya bukan hanya sekadar menulis kode, saya juga seorang freelance website kepada klien perusahaan/bisnis, dan suka mengembangkan serta memecahkan masalah. Fokus utama saya saat ini adalah <strong>Frontend Development</strong> menggunakan ekosistem modern, namun saya selalu lapar untuk belajar teknologi backend dan mobile app development.</p>
+          <blockquote class="quote">“TERUS LAH BERKARYA DAN INGAT LAH! ORANG YANG SELALU MERENDAHKAN MU DIA HANYA IRI DENGAN PENCAPAIANMU. FOCUS ON YOUR WORLD AND LET THE DOGS ALWAYS BARK IN FRONT OF YOU.” <span class="mono">@ichanndm</span></blockquote>
+          <p>Walau terdengar sulit, saya berusaha untuk merubah dunia menjadi lebih modern dan canggih.</p>
+          <span class="sticker">KEEP CODING · ALWAYS LEARNING · NEVER GIVE UP</span>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="section" id="kontak"><div class="wrap">
+      <div class="contact-panel reveal">
+        <span class="eyebrow">READY TO START?</span>
+        <h2>Let's Create<br><span class="highlight orange">Something Epic.</span></h2>
+        <p>Punya ide, project, atau ingin berkolaborasi? Mari kita wujudkan bersama.</p>
+        <div class="contact-links">
+          <a class="contact-card" href="https://github.com/sanzgeminiai999-tech" target="_blank" rel="noopener"><span style="font-size:25px">⌘</span><span><b>GitHub</b><small>sanzgeminiai999-tech</small></span></a>
+          <a class="contact-card" href="https://www.instagram.com/sanzzzdm" target="_blank" rel="noopener"><span style="font-size:25px">◎</span><span><b>Instagram</b><small>@ichanndm</small></span></a>
+          <a class="contact-card" href="mailto:aim.sanz.999@gmail.com"><span style="font-size:25px">✉</span><span><b>Email</b><small>aim.sanz.999@gmail.com</small></span></a>
+          <a class="contact-card" href="https://wa.me/6282310339247?text=Halo%20Ichanndev%2C%20saya%20ingin%20berdiskusi%20tentang%20project." target="_blank" rel="noopener"><span style="font-size:25px">☏</span><span><b>WhatsApp</b><small>Chat langsung</small></span></a>
+        </div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> ICHANNDEV · ALL SYSTEMS NOMINAL.</span><span>DESIGNED WITH INTENTION / BUILT WITH CODE</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+
+  <audio id="bgAudio" loop preload="none"><source src="/Where We Are (Lyrics) - One Direction [Unreleased].mp3" type="audio/mpeg"></audio>
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" data-close aria-label="Tutup">×</button><div class="modal-content" id="projectModalContent"></div></div></div>
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-label="Pratinjau sertifikat"><div class="modal-box"><button class="modal-close" data-close aria-label="Tutup">×</button><div class="modal-content" id="certModalContent"></div></div></div>
+
+  <script>
+    const projectData = {
+      comic:{title:"Portofolio Komik Style",image:"/Screenshot_20251112-103552_Spck Editor.png",description:"Konsep unik dengan gaya visual komik. Portofolio ini menonjolkan karakter visual yang ekspresif dan berbeda.",tags:["HTML","CSS","JavaScript"]},
+      games:{title:"Game Collection",image:"/Screenshot_20251110-022143_Spck Editor.png",description:"Katalog game interaktif dengan fitur filter agar pengunjung dapat menjelajahi koleksi game dengan lebih mudah.",tags:["HTML","CSS","JavaScript"]},
+      payment:{title:"All Payment",image:"/Screenshot_20251112-102249_Spck Editor.png",description:"Pembayaran modern dan responsif. Memudahkan pembayaran lewat aplikasi uang digital dengan pilihan payment yang lengkap.",tags:["Frontend","UI/UX"]},
+      birthday:{title:"Birthday Event",image:"/Screenshot_20260627-124637_Spck Editor.jpg",description:"Halaman ucapan berbentuk website dan bisa di-custom sendiri untuk kata-kata / kalimat. Praktis, mudah disampaikan, dan effort.",tags:["Animation","Frontend & Backend"]},
+      coffee:{title:"Website Coffee Shop",image:"/Screenshot_20260627-125125_Spck Editor.jpg",description:"Pemesanan online yang diteruskan ke nomor WhatsApp. Praktis, cepat, dan memudahkan pelanggan mengetahui menu.",tags:["HTML","CSS","JavaScript","Frontend"]}
+    };
+    const projectModal=document.getElementById("projectModal"),certModal=document.getElementById("certModal");
+    let lastModalTrigger=null;
+    function openModal(modal){lastModalTrigger=document.activeElement;modal.classList.remove("is-closing");modal.classList.add("open");document.body.style.overflow="hidden";modal.querySelector("[data-close]").focus()}
+    function closeModal(modal){if(!modal||!modal.classList.contains("open"))return;modal.classList.remove("open");modal.classList.add("is-closing");window.setTimeout(()=>{modal.classList.remove("is-closing");if(!document.querySelector(".modal.open"))document.body.style.overflow="";if(lastModalTrigger&&typeof lastModalTrigger.focus==="function")lastModalTrigger.focus()},270)}
+    document.querySelectorAll(".detail-btn").forEach(btn=>btn.addEventListener("click",()=>{
+      const p=projectData[btn.dataset.project];if(!p)return;
+      document.getElementById("projectModalContent").innerHTML=`<span class="eyebrow">PROJECT PREVIEW / ICHANNDEV</span><img src="${p.image}" alt="${p.title}" onerror="this.src='https://placehold.co/900x560/e5e7eb/111827?text=Project+Preview'"><h3 id="modalTitle">${p.title}</h3><p>${p.description}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>`;
+      openModal(projectModal);
+    }));
+    document.querySelectorAll(".cert-card").forEach(card=>card.addEventListener("click",()=>{
+      const src=card.dataset.cert,title=card.dataset.title;
+      document.getElementById("certModalContent").innerHTML=`<span class="eyebrow">CERTIFICATE / FULL PREVIEW</span><h3>${title}</h3><img src="${src}" alt="${title}" onerror="this.src='https://placehold.co/1200x850/e5e7eb/111827?text=File+${encodeURIComponent(title)}'">`;
+      openModal(certModal);
+    }));
+    document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>closeModal(b.closest(".modal"))));
+    [projectModal,certModal].forEach(m=>{m.addEventListener("click",e=>{if(e.target===m)closeModal(m)})});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape"){[projectModal,certModal].forEach(m=>closeModal(m))}});
+    const menuToggle=document.getElementById("menuToggle"),mobileNav=document.getElementById("mobileNav");
+    menuToggle.addEventListener("click",()=>{const open=mobileNav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",String(open))});
+    mobileNav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobileNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false")}));
+    const audio=document.getElementById("bgAudio"),musicToggle=document.getElementById("musicToggle");
+    musicToggle.addEventListener("click",async()=>{try{if(audio.paused){await audio.play();musicToggle.textContent="Ⅱ Pause Music"}else{audio.pause();musicToggle.textContent="▶ Play Music"}}catch(err){musicToggle.textContent="Audio tidak tersedia"}});
+    document.getElementById("year").textContent=new Date().getFullYear();
+    // Reveal and stagger all featured grids, including certificates and timeline cards.
+    document.querySelectorAll(".cert-card, .timeline-card").forEach(el=>el.classList.add("reveal"));
+    const staggerGroups=[
+      [".project-grid", ".project"],
+      [".skills-grid", ".skill"],
+      [".cert-grid", ".cert-card"],
+      [".timeline", ".timeline-card"]
+    ];
+    staggerGroups.forEach(([groupSelector,itemSelector])=>{
+      document.querySelectorAll(groupSelector).forEach(group=>{
+        group.querySelectorAll(`:scope > ${itemSelector}`).forEach((item,index)=>{
+          item.style.setProperty("--reveal-delay",`${Math.min(index*100,700)}ms`);
+        });
+      });
+    });
+    const revealItems=document.querySelectorAll(".reveal");
+    if("IntersectionObserver" in window){
+      const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+        if(entry.isIntersecting){entry.target.classList.add("in");revealObserver.unobserve(entry.target)}
+      }),{threshold:.12,rootMargin:"0px 0px -35px 0px"});
+      revealItems.forEach(el=>revealObserver.observe(el));
+    }else{
+      revealItems.forEach(el=>el.classList.add("in"));
+    }
+
+    // Smooth in-page navigation with a sticky-navbar offset.
+    const stickyNav=document.querySelector(".nav");
+    const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+    function closeMobileMenu(){
+      if(!mobileNav||!menuToggle)return;
+      mobileNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded","false");
+    }
+    function scrollToSection(target,hash){
+      if(!target)return;
+      const navOffset=stickyNav?stickyNav.getBoundingClientRect().height:0;
+      const targetTop=target.getBoundingClientRect().top+window.pageYOffset-navOffset-14;
+      window.scrollTo({top:Math.max(0,targetTop),behavior:reduceMotion.matches?"auto":"smooth"});
+      if(hash&&window.location.hash!==hash){history.pushState(null,"",hash)}
+    }
+
+    // Intercept hash links consistently (desktop nav, mobile nav, hero CTAs, footer).
+    document.addEventListener("click",event=>{
+      const anchor=event.target.closest("a[href]");
+      if(!anchor||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+      if(anchor.hasAttribute("download")||(anchor.target&&anchor.target.toLowerCase()==="_blank"))return;
+      let destination;
+      try{destination=new URL(anchor.href,window.location.href)}catch(_){return;}
+      if(destination.origin===window.location.origin&&destination.pathname===window.location.pathname&&destination.search===window.location.search&&destination.hash){
+        let id;
+        try{id=decodeURIComponent(destination.hash.slice(1))}catch(_){id=destination.hash.slice(1)}
+        const target=document.getElementById(id);
+        if(!target)return;
+        event.preventDefault();
+        if(anchor.closest("#mobileNav"))closeMobileMenu();
+        scrollToSection(target,destination.hash);
+        return;
+      }
+
+      // A real page change gets the curtain; special protocols are left to the browser.
+      if((destination.protocol==="http:"||destination.protocol==="https:")&&destination.href!==window.location.href){
+        event.preventDefault();
+        closeMobileMenu();
+        beginPageTransition(destination.href);
+      }
+    });
+
+    // Active navigation state (scroll spy).
+    const trackedSections=["identitas","showcase","arsenal","prestasi","tentang"]
+      .map(id=>document.getElementById(id)).filter(Boolean);
+    const trackedLinks=document.querySelectorAll('.nav-links a[href^="#"], .mobile-nav a[href^="#"]');
+    function updateActiveNavigation(){
+      const activationLine=(stickyNav?stickyNav.getBoundingClientRect().height:0)+150;
+      let activeId="";
+      trackedSections.forEach(section=>{if(section.getBoundingClientRect().top<=activationLine)activeId=section.id});
+      trackedLinks.forEach(link=>{
+        const isActive=link.getAttribute("href")==="#"+activeId&&Boolean(activeId);
+        link.classList.toggle("is-active",isActive);
+        if(isActive)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current");
+      });
+    }
+
+    // Scroll progress + light parallax on the four hero stickers.
+    const progressFill=document.getElementById("scrollProgressFill");
+    const heroStickers=[...document.querySelectorAll(".hero-art .float-sticker")];
+    const parallaxSpeeds=[.105,.145,.09,.125];
+    let scrollFramePending=false;
+    function renderScrollEffects(){
+      const root=document.documentElement;
+      const maxScroll=Math.max(1,root.scrollHeight-window.innerHeight);
+      const ratio=Math.min(1,Math.max(0,window.scrollY/maxScroll));
+      if(progressFill)progressFill.style.transform=`scaleX(${ratio})`;
+      updateActiveNavigation();
+      if(!reduceMotion.matches){
+        heroStickers.forEach((sticker,index)=>{
+          const speed=parallaxSpeeds[index]||.1;
+          const y=Math.max(-22,Math.min(22,-window.scrollY*speed));
+          const rotation=Math.max(-3,Math.min(3,window.scrollY*speed*.11));
+          sticker.style.setProperty("--parallax-y",`${y.toFixed(2)}px`);
+          sticker.style.setProperty("--parallax-rotation",`${rotation.toFixed(2)}deg`);
+        });
+      }
+      scrollFramePending=false;
+    }
+    function requestScrollEffects(){if(!scrollFramePending){scrollFramePending=true;window.requestAnimationFrame(renderScrollEffects)}}
+    window.addEventListener("scroll",requestScrollEffects,{passive:true});
+    window.addEventListener("resize",requestScrollEffects,{passive:true});
+    requestScrollEffects();
+
+    // Loader progress reaches 100% after the page load event, then the curtain slides up.
+    const pageLoader=document.getElementById("pageLoader");
+    const loaderPercent=document.getElementById("loaderPercent");
+    const loaderFill=document.getElementById("loaderFill");
+    let loadingValue=0,loaderFinished=false;
+    function setLoaderProgress(value){
+      loadingValue=Math.max(0,Math.min(100,value));
+      if(loaderPercent)loaderPercent.textContent=`${Math.round(loadingValue)}%`;
+      if(loaderFill)loaderFill.style.width=`${loadingValue}%`;
+    }
+    const loadingTicker=window.setInterval(()=>{
+      if(loadingValue<90)setLoaderProgress(Math.min(90,loadingValue+Math.max(2,Math.ceil((90-loadingValue)*.12))));
+    },28);
+    function finishPageLoader(){
+      if(loaderFinished)return;
+      loaderFinished=true;
+      window.clearInterval(loadingTicker);
+      const finishTicker=window.setInterval(()=>{
+        const next=Math.min(100,loadingValue+Math.max(3,Math.ceil((100-loadingValue)*.38)));
+        setLoaderProgress(next);
+        if(next>=100){
+          window.clearInterval(finishTicker);
+          window.setTimeout(()=>{pageLoader&&pageLoader.classList.add("is-hidden")},130);
+        }
+      },18);
+    }
+    window.addEventListener("load",finishPageLoader,{once:true});
+    if(document.readyState==="complete")finishPageLoader();
+    window.setTimeout(finishPageLoader,6500);
+
+    // Reuse the same curtain before navigating to another page.
+    function beginPageTransition(destination){
+      if(!pageLoader){window.location.assign(destination);return;}
+      window.clearInterval(loadingTicker);
+      setLoaderProgress(100);
+      pageLoader.classList.remove("is-hidden");
+      pageLoader.classList.add("is-leaving");
+      window.setTimeout(()=>window.location.assign(destination),620);
+    }
+    window.addEventListener("pageshow",event=>{
+      if(event.persisted&&pageLoader){pageLoader.classList.remove("is-leaving");pageLoader.classList.add("is-hidden")}
+    });
+
+    // Close the mobile navigation when resizing back to desktop.
+    window.addEventListener("resize",()=>{if(window.innerWidth>700){mobileNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false")}requestScrollEffects()});
+    window.addEventListener("hashchange",requestScrollEffects);
+  </script>
+</body>
+</html>
